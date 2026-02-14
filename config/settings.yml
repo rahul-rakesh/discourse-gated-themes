@@ -1,0 +1,11 @@
+plugins:
+  gated_themes_enabled:
+    default: true
+    client: true
+
+  gated_themes_allowed_groups:
+    default: ""
+    type: group_list
+
+  gated_themes_free_scheme_prefix:
+    default: ""

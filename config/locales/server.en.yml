@@ -1,0 +1,5 @@
+en:
+  site_settings:
+    gated_themes_enabled: "Enable gated color schemes. When enabled, only schemes matching the free prefix are shown to users outside the allowed groups."
+    gated_themes_allowed_groups: "Groups that can access all color schemes. Users not in these groups only see schemes matching the free prefix. Leave empty to disable gating."
+    gated_themes_free_scheme_prefix: "Color schemes whose name starts with this prefix are visible to all users. Leave blank to show all schemes when no groups are configured."
